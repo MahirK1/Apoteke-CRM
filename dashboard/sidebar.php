@@ -19,9 +19,8 @@
             <div class="navbar-vertical-content scrollbar">
               <ul class="navbar-nav flex-column mb-3" id="navbarVerticalNav">
                 <li class="nav-item">
-                  <!-- parent pages--><a class="nav-link" href="../dashboard/index.php" role="button" data-bs-toggle="collapse" aria-expanded="true" aria-controls="dashboard">
-                    
-                    <div class="d-flex align-items-center"><span class="nav-link-icon"><span class="fas fa-chart-pie"></span></span><span class="nav-link-text ps-1">Početna</span>
+                  <!-- parent pages--><a class="nav-link" href="../dashboard/index.php" role="button">
+                  <div class="d-flex align-items-center"><span class="nav-link-icon"><span class="fas fa-home"></span></span><span class="nav-link-text ps-1">Početna</span>
                     </div>
                   </a>
                 </li>
@@ -46,7 +45,7 @@
                     <div class="d-flex align-items-center"><span class="nav-link-icon"><span class="far fa-hospital"></span></span><span class="nav-link-text ps-1">Apoteke</span>
                     </div>
                   </a>
-                  <a class="nav-link" href="../app/posjete.php" role="button">
+                  <a class="nav-link" href="../app/event-list.php" role="button">
                     <div class="d-flex align-items-center"><span class="nav-link-icon"><span class="fas fa-people-arrows"></span></span><span class="nav-link-text ps-1">Posjete</span>
                     </div>
                   </a>                      
